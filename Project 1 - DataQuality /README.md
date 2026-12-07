@@ -27,12 +27,12 @@ This project simulates a healthcare data quality monitoring process by comparing
 
 ## Project Deliverables
 
-- [Executive Data Quality Dashboard (PDF)](results/scorecard.pdf)
-- [Excel Data Quality Scorecard](results/scorecard.xlsx)
+- [Executive Data Quality Dashboard (PDF)](Results/scorecard.pdf)
+- [Excel Data Quality Scorecard](Results/scorecard.xlsx)
 - [Clinical Data Dictionary](docs/data_dictionary.xlsx)
 - [Error Injection Documentation](docs/error_injection_log.pdf)
-- [SQL Validation Rules](sql/checks.sql)
-- [Healthcare Encounter Analysis](results/healthcare_encounter_analysis.xlsx)
+- [SQL Validation Rules](SQL/checks.sql)
+- [Healthcare Encounter Analysis](Results/healthcare_encounter_analysis.xlsx)
 
 ## Tools and Technologies
 
