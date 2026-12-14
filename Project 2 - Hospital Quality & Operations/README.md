@@ -179,6 +179,13 @@ All ten final SQL validation rules passed during project testing. Additionally, 
 - [Data Validation Report](Results/Hospital_Analytics_Data_Validation_Report.pdf)
 - [Executive Findings Memo](Results/Hospital_Analytics_Executive_Findings_Memo.pdf)
 
+  ### Tableau Dashboards
+
+- [View Live Interactive Dashboard](https://public.tableau.com/app/profile/sravyasree.ugni/viz/MassachusettsHospitalQualityOperationsIntelligenceDashboard/ExecutiveOverview)
+- [Tableau Packaged Workbook (.twbx)](Tableau/MA_Hospital_Quality_Operations_test.twbx)
+- [Dashboard Screenshots](Tableau%20/Screenshots/)
+  
+
 ## Data Source
 
 CMS Provider Data Catalog — Hospitals, October 2026 release.
