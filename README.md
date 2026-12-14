@@ -43,3 +43,22 @@ Clinical Data Analytics, Healthcare Analytics, Clinical Informatics, Healthcare 
 ## Data Privacy
 
 Portfolio projects use public or synthetic healthcare datasets.
+
+### Project 2 — Massachusetts Hospital Quality & Operations Intelligence Dashboard
+
+An end-to-end healthcare analytics and business intelligence project using publicly available CMS Care Compare data.
+
+**Key Achievements:**
+
+- Developed a dimensional database containing over 1 million analytical records.
+- Evaluated 11 healthcare KPIs across 65 Massachusetts hospitals.
+- Implemented advanced SQL, benchmark comparisons, peer-group rankings and infection surveillance.
+- Developed three interactive Tableau dashboards covering executive performance, clinical quality and safety, and operational efficiency.
+- Identified nine statistically significant elevated infection signals across seven hospitals.
+- Produced comprehensive data validation, KPI documentation and executive recommendations.
+
+**Tools:** SQL, SQLite, Tableau, Excel, Dimensional Modeling, Healthcare Analytics.
+
+[Explore Project 2](Project%202%20-%20Hospital%20Quality%20%26%20Operations/)
+
+[View Live Interactive Tableau Dashboard](https://public.tableau.com/app/profile/sravyasree.ugni/viz/MassachusettsHospitalQualityOperationsIntelligenceDashboard/ExecutiveOverview) 
