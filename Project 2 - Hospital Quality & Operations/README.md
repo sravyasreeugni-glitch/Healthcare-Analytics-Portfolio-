@@ -79,6 +79,10 @@ Features:
 - Readmission versus patient experience analysis.
 - Hospital performance heatmap.
 - Interactive hospital selection and KPI parameters.
+  
+ ![Executive Overview](Tableau%20/Screenshots/01_Executive_Overview.png)
+ 
+ 
 
 ### 2. Clinical Quality & Safety
 
@@ -92,6 +96,9 @@ Features:
 - Patient Safety Indicator component analysis.
 - Sepsis care performance evaluation.
 
+![Clinical Quality and Safety](Tableau%20/Screenshots/02_Clinical_Quality_Safety.png)
+
+
 ### 3. Operations & Patient Experience
 
 Evaluates operational efficiency and patient-centered performance.
@@ -103,6 +110,9 @@ Features:
 - Hospital peer-group comparisons.
 - Patient experience rankings.
 - Operational improvement priorities.
+  
+![Operations and Patient Experience](Tableau%20/Screenshots/03_Operations_Patient_Experience.png)
+
 
 ## Key Analytical Findings
 
