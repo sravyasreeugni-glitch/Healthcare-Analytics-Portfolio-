@@ -1,0 +1,5 @@
+infection_id,infection_type,start_date,end_date,reporting_hospitals,total_observed_infections,total_predicted_infections,unweighted_average_sir,pooled_sir,published_ma_sir,difference_from_state_sir,observed_minus_predicted
+HAI_1,CLABSI,2025-01-01,2025-12-31,41,240.0,392.86,0.621878048780488,0.610904647966197,0.608,0.0029,-152.86
+HAI_2,CAUTI,2025-01-01,2025-12-31,45,320.0,337.746,0.877377777777778,0.947457556862258,0.943,0.0045,-17.75
+HAI_5,MRSA,2025-01-01,2025-12-31,41,175.0,224.287,0.843292682926829,0.780250304297619,0.778,0.0023,-49.29
+HAI_6,CDI,2025-01-01,2025-12-31,51,912.0,875.64,0.898941176470588,1.04152391393723,1.04,0.0015,36.36
