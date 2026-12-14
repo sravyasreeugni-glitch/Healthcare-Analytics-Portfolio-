@@ -169,14 +169,10 @@ All ten final SQL validation rules passed during project testing. Additionally, 
 
 ## Project Deliverables
 
-- SQL development and validation scripts.
-- Processed analytical datasets.
-- Database entity-relationship diagram.
-- Healthcare KPI dictionary.
-- Data validation report.
-- Reporting specification.
-- Executive findings memo.
-- Tableau packaged workbook and dashboard screenshots.
+
+- [Healthcare KPI Dictionary](docs/KPI_Dictionary_Updated.xlsx)
+- [Database ERD](docs/Hospital_Analytics_ERD.pdf)
+- [Reporting Specification](docs/Hospital_Analytics_Reporting_Specification.pdf)
 
 ## Data Source
 
