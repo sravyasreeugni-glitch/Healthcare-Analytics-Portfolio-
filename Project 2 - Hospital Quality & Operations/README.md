@@ -174,6 +174,11 @@ All ten final SQL validation rules passed during project testing. Additionally, 
 - [Database ERD](docs/Hospital_Analytics_ERD.pdf)
 - [Reporting Specification](docs/Hospital_Analytics_Reporting_Specification.pdf)
 
+### Analysis Results
+
+- [Data Validation Report](Results/Hospital_Analytics_Data_Validation_Report.pdf)
+- [Executive Findings Memo](Results/Hospital_Analytics_Executive_Findings_Memo.pdf)
+
 ## Data Source
 
 CMS Provider Data Catalog — Hospitals, October 2026 release.
