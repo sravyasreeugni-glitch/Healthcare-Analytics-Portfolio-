@@ -184,6 +184,11 @@ All ten final SQL validation rules passed during project testing. Additionally, 
 - [View Live Interactive Dashboard](https://public.tableau.com/app/profile/sravyasree.ugni/viz/MassachusettsHospitalQualityOperationsIntelligenceDashboard/ExecutiveOverview)
 - [Tableau Packaged Workbook (.twbx)](Tableau/MA_Hospital_Quality_Operations_test.twbx)
 - [Dashboard Screenshots](Tableau%20/Screenshots/)
+
+  ### Data Engineering & Analytical Datasets
+
+- [SQL Development and Validation Scripts](SQL%20/)
+- [Processed CMS Analytical Datasets](data%20/Processed/) 
   
 
 ## Data Source
