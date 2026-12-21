@@ -97,7 +97,7 @@ Phase summaries represent averages of weekly measures rather than pooled patient
 | [01_Data](01_Data/) | CMS analytical datasets and simulated performance data |
 | [02_SQL](02_SQL/) | Data profiling, hospital selection and baseline assessment |
 | [03_Quality_Improvement](03_Quality_Improvement/) | Project charter, RCA, Pareto analysis, intervention planning, KPI framework and control plan |
-| [04_Process_Maps](04_Process_Maps/) | Current-state and future-state ED workflows |
+| [04_Process_Maps](04_Process%20maps/) | Current-state and future-state ED workflows |
 | [05_Risk_Assessment](05_Risk_Assessment/) | FMEA risk assessment |
 | [06_Dashboards](06_Dashboards/) | Tableau dashboard and visualizations |
 | [07_Documentation](07_Documentation/) | Final project report |
