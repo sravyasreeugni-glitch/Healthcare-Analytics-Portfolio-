@@ -88,7 +88,7 @@ Phase summaries represent averages of weekly measures rather than pooled patient
 
 [View Interactive Tableau Dashboard](https://public.tableau.com/app/profile/sravyasree.ugni/viz/EDThroughputPatientFlowOptimizationHealthcareQualityImprovement/EDQualityImprovementDashboard_)
 
-![ED Quality Improvement Dashboard](06_Dashboards/ED_Quality_Improvement_Dashboard.png)
+![ED Quality Improvement Dashboard](06_Dashboards/ED%20Quality%20Improvement%20Dashboard..png)
 
 ## Project Deliverables
 
