@@ -1,0 +1,275 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="5pmTHrDDq00iQ6KCOc2h">
+    <mxGraphModel dx="2607" dy="1585" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="9Uv9RlsNkRmdAGTyxFS5-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#6c8ebf;strokeWidth=1;fontSize=13;fillColor=#dae8fc;" value="&lt;meta charset=&quot;utf-8&quot;&gt;&lt;strong&gt;&lt;span&gt;Prolonged ED Visit Duration: 314 min&lt;/span&gt;&lt;/strong&gt;&lt;br&gt;&lt;strong&gt;&lt;span&gt;Elevated LWBS Rate: 8%&lt;/span&gt;&lt;/strong&gt;" vertex="1">
+          <mxGeometry height="85" width="187" x="280" y="75" as="geometry" />
+        </mxCell>
+        <mxCell id="9Uv9RlsNkRmdAGTyxFS5-2" edge="1" parent="1" style="edgeStyle=none;orthogonalLoop=1;jettySize=auto;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;curved=1;strokeColor=#004C99;strokeWidth=3;" value="">
+          <mxGeometry relative="1" width="120" as="geometry">
+            <Array as="points" />
+            <mxPoint x="-781" y="126.5" as="sourcePoint" />
+            <mxPoint x="281.33" y="120" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="9Uv9RlsNkRmdAGTyxFS5-6" edge="1" parent="1" source="9Uv9RlsNkRmdAGTyxFS5-5" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-453.67" y="123.33" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="9Uv9RlsNkRmdAGTyxFS5-5" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="PEOPLE&amp;nbsp;" vertex="1">
+          <mxGeometry height="30" width="60" x="-696" y="-102" as="geometry" />
+        </mxCell>
+        <mxCell id="9Uv9RlsNkRmdAGTyxFS5-8" edge="1" parent="1" source="9Uv9RlsNkRmdAGTyxFS5-7" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-127" y="123.33" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="9Uv9RlsNkRmdAGTyxFS5-7" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" value="PROCESS&amp;nbsp;" vertex="1">
+          <mxGeometry height="30" width="80" x="-303" y="-118" as="geometry" />
+        </mxCell>
+        <mxCell id="9Uv9RlsNkRmdAGTyxFS5-10" edge="1" parent="1" source="9Uv9RlsNkRmdAGTyxFS5-9" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="163" y="119.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="9Uv9RlsNkRmdAGTyxFS5-9" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="TECHNOLOGY&amp;nbsp;" vertex="1">
+          <mxGeometry height="30" width="60" x="4" y="-125" as="geometry" />
+        </mxCell>
+        <mxCell id="9Uv9RlsNkRmdAGTyxFS5-12" edge="1" parent="1" source="9Uv9RlsNkRmdAGTyxFS5-11" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=0;exitDx=0;exitDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-460.33" y="123.33" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="9Uv9RlsNkRmdAGTyxFS5-11" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="ENVIRONMENT&amp;nbsp;" vertex="1">
+          <mxGeometry height="30" width="60" x="-676" y="343" as="geometry" />
+        </mxCell>
+        <mxCell id="9Uv9RlsNkRmdAGTyxFS5-14" edge="1" parent="1" source="9Uv9RlsNkRmdAGTyxFS5-13" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0;exitDx=0;exitDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-132" y="123.33" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="9Uv9RlsNkRmdAGTyxFS5-13" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="MEASUREMENT&amp;nbsp;" vertex="1">
+          <mxGeometry height="30" width="60" x="-336" y="346" as="geometry" />
+        </mxCell>
+        <mxCell id="9Uv9RlsNkRmdAGTyxFS5-16" edge="1" parent="1" source="9Uv9RlsNkRmdAGTyxFS5-15" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0;exitDx=0;exitDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="163" y="124.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="9Uv9RlsNkRmdAGTyxFS5-15" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="MANAGEMENT&amp;nbsp;" vertex="1">
+          <mxGeometry height="30" width="60" x="-40" y="346" as="geometry" />
+        </mxCell>
+        <mxCell id="9Uv9RlsNkRmdAGTyxFS5-30" edge="1" parent="1" source="9Uv9RlsNkRmdAGTyxFS5-19" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-637" y="-51.666666666666515" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="9Uv9RlsNkRmdAGTyxFS5-19" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Staffing Mismatch&amp;nbsp;" vertex="1">
+          <mxGeometry height="30" width="128" x="-846" y="-66" as="geometry" />
+        </mxCell>
+        <mxCell id="9Uv9RlsNkRmdAGTyxFS5-29" edge="1" parent="1" source="9Uv9RlsNkRmdAGTyxFS5-21" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-597" y="-11.666666666666515" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="9Uv9RlsNkRmdAGTyxFS5-21" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="High Provider Workload&amp;nbsp;" vertex="1">
+          <mxGeometry height="30" width="168" x="-846" y="-27" as="geometry" />
+        </mxCell>
+        <mxCell id="9Uv9RlsNkRmdAGTyxFS5-28" edge="1" parent="1" source="9Uv9RlsNkRmdAGTyxFS5-24" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-560.3333333333333" y="26.666666666666742" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="9Uv9RlsNkRmdAGTyxFS5-24" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Limited Triage Staffing&amp;nbsp;" vertex="1">
+          <mxGeometry height="30" width="168" x="-844" y="11" as="geometry" />
+        </mxCell>
+        <mxCell id="9Uv9RlsNkRmdAGTyxFS5-27" edge="1" parent="1" source="9Uv9RlsNkRmdAGTyxFS5-26" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.25;exitDx=0;exitDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-525.333333333333" y="58.333333333333485" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="9Uv9RlsNkRmdAGTyxFS5-26" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Communication gaps&amp;nbsp;" vertex="1">
+          <mxGeometry height="30" width="60" x="-798" y="51" as="geometry" />
+        </mxCell>
+        <mxCell id="9Uv9RlsNkRmdAGTyxFS5-34" edge="1" parent="1" source="9Uv9RlsNkRmdAGTyxFS5-31" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-240.33333333333303" y="-55" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="9Uv9RlsNkRmdAGTyxFS5-31" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;ul&gt;&lt;li&gt;Inefficient registration and triage workflows&lt;/li&gt;&lt;/ul&gt;" vertex="1">
+          <mxGeometry height="39" width="288" x="-614" y="-75" as="geometry" />
+        </mxCell>
+        <mxCell id="9Uv9RlsNkRmdAGTyxFS5-33" edge="1" parent="1" source="9Uv9RlsNkRmdAGTyxFS5-32" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.25;exitDx=0;exitDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-222" y="-20" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="9Uv9RlsNkRmdAGTyxFS5-32" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;ul&gt;&lt;li&gt;Delayed laboratory and imaging turnaround&lt;/li&gt;&lt;/ul&gt;" vertex="1">
+          <mxGeometry height="30" width="274" x="-591" y="-27" as="geometry" />
+        </mxCell>
+        <mxCell id="9Uv9RlsNkRmdAGTyxFS5-37" edge="1" parent="1" source="9Uv9RlsNkRmdAGTyxFS5-35" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-180.33333333333303" y="30" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="9Uv9RlsNkRmdAGTyxFS5-35" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;ul&gt;&lt;li&gt;Delayed discharge and admission processes&lt;/li&gt;&lt;/ul&gt;" vertex="1">
+          <mxGeometry height="30" width="239" x="-553" y="15" as="geometry" />
+        </mxCell>
+        <mxCell id="9Uv9RlsNkRmdAGTyxFS5-38" edge="1" parent="1" source="9Uv9RlsNkRmdAGTyxFS5-36" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-163.66666666666652" y="63.333333333333485" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="9Uv9RlsNkRmdAGTyxFS5-36" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;ul&gt;&lt;li&gt;Inefficient external transfer coordination&lt;/li&gt;&lt;/ul&gt;" vertex="1">
+          <mxGeometry height="24" width="280" x="-532" y="51" as="geometry" />
+        </mxCell>
+        <mxCell id="9Uv9RlsNkRmdAGTyxFS5-43" edge="1" parent="1" source="9Uv9RlsNkRmdAGTyxFS5-39" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="53" y="-56.666666666666515" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="9Uv9RlsNkRmdAGTyxFS5-39" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;ul&gt;&lt;li&gt;Limited real-time patient flow visibility&lt;/li&gt;&lt;/ul&gt;" vertex="1">
+          <mxGeometry height="30" width="182" x="-212" y="-72" as="geometry" />
+        </mxCell>
+        <mxCell id="9Uv9RlsNkRmdAGTyxFS5-44" edge="1" parent="1" source="9Uv9RlsNkRmdAGTyxFS5-40" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="88" y="-11.666666666666515" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="9Uv9RlsNkRmdAGTyxFS5-40" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;ul&gt;&lt;li&gt;Inefficient EHR documentation workflows&lt;/li&gt;&lt;/ul&gt;" vertex="1">
+          <mxGeometry height="30" width="205" x="-205" y="-27" as="geometry" />
+        </mxCell>
+        <mxCell id="9Uv9RlsNkRmdAGTyxFS5-45" edge="1" parent="1" source="9Uv9RlsNkRmdAGTyxFS5-41" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="118" y="28.333333333333485" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="9Uv9RlsNkRmdAGTyxFS5-41" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;ul&gt;&lt;li&gt;Delayed diagnostic result notifications&lt;/li&gt;&lt;/ul&gt;" vertex="1">
+          <mxGeometry height="30" width="172" x="-172" y="14" as="geometry" />
+        </mxCell>
+        <mxCell id="9Uv9RlsNkRmdAGTyxFS5-46" edge="1" parent="1" source="9Uv9RlsNkRmdAGTyxFS5-42" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="134.66666666666697" y="70" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="9Uv9RlsNkRmdAGTyxFS5-42" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;ul&gt;&lt;li&gt;Limited integration with bed management systems&lt;/li&gt;&lt;/ul&gt;" vertex="1">
+          <mxGeometry height="30" width="242" x="-170" y="55" as="geometry" />
+        </mxCell>
+        <mxCell id="9Uv9RlsNkRmdAGTyxFS5-51" edge="1" parent="1" source="9Uv9RlsNkRmdAGTyxFS5-47" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-515.333333333333" y="176.66666666666674" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="9Uv9RlsNkRmdAGTyxFS5-47" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;meta charset=&quot;utf-8&quot;&gt;&lt;ul&gt;&lt;li&gt;Limited ED treatment space&lt;/li&gt;&lt;/ul&gt;" vertex="1">
+          <mxGeometry height="30" width="192" x="-917" y="157" as="geometry" />
+        </mxCell>
+        <mxCell id="9Uv9RlsNkRmdAGTyxFS5-52" edge="1" parent="1" source="9Uv9RlsNkRmdAGTyxFS5-48" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.75;exitDx=0;exitDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-557" y="216.66666666666674" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="9Uv9RlsNkRmdAGTyxFS5-48" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;meta charset=&quot;utf-8&quot;&gt;&lt;ul&gt;&lt;li&gt;Inpatient bed availability constraints&lt;/li&gt;&lt;/ul&gt;" vertex="1">
+          <mxGeometry height="30" width="239" x="-923" y="194" as="geometry" />
+        </mxCell>
+        <mxCell id="9Uv9RlsNkRmdAGTyxFS5-53" edge="1" parent="1" source="9Uv9RlsNkRmdAGTyxFS5-49" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-575.3333333333333" y="251.66666666666674" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="9Uv9RlsNkRmdAGTyxFS5-49" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;ul&gt;&lt;li&gt;Overcrowded waiting areas&lt;/li&gt;&lt;/ul&gt;" vertex="1">
+          <mxGeometry height="30" width="160" x="-870" y="237" as="geometry" />
+        </mxCell>
+        <mxCell id="9Uv9RlsNkRmdAGTyxFS5-54" edge="1" parent="1" source="9Uv9RlsNkRmdAGTyxFS5-50" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-617" y="295" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="9Uv9RlsNkRmdAGTyxFS5-50" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;ul&gt;&lt;li&gt;Limited dedicated fast-track capacity&lt;/li&gt;&lt;/ul&gt;" vertex="1">
+          <mxGeometry height="30" width="235" x="-921" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="9Uv9RlsNkRmdAGTyxFS5-59" edge="1" parent="1" source="9Uv9RlsNkRmdAGTyxFS5-55" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-177" y="165" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="9Uv9RlsNkRmdAGTyxFS5-55" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;meta charset=&quot;utf-8&quot;&gt;&lt;ul&gt;&lt;li&gt;Limited real-time KPI monitoring&lt;/li&gt;&lt;/ul&gt;" vertex="1">
+          <mxGeometry height="30" width="235" x="-501" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="9Uv9RlsNkRmdAGTyxFS5-60" edge="1" parent="1" source="9Uv9RlsNkRmdAGTyxFS5-56" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-190.33333333333303" y="201.66666666666674" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="9Uv9RlsNkRmdAGTyxFS5-56" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;ul&gt;&lt;li&gt;Inconsistent patient flow timestamp documentation&lt;/li&gt;&lt;/ul&gt;" vertex="1">
+          <mxGeometry height="30" width="187" x="-490" y="187" as="geometry" />
+        </mxCell>
+        <mxCell id="9Uv9RlsNkRmdAGTyxFS5-61" edge="1" parent="1" source="9Uv9RlsNkRmdAGTyxFS5-57" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-242" y="245" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="9Uv9RlsNkRmdAGTyxFS5-57" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;ul&gt;&lt;li&gt;Limited analysis of peak-hour demand patterns&lt;/li&gt;&lt;/ul&gt;" vertex="1">
+          <mxGeometry height="30" width="239" x="-532" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="9Uv9RlsNkRmdAGTyxFS5-62" edge="1" parent="1" source="9Uv9RlsNkRmdAGTyxFS5-58" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.25;exitDx=0;exitDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-270.33333333333303" y="280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="9Uv9RlsNkRmdAGTyxFS5-58" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;meta charset=&quot;utf-8&quot;&gt;&lt;ul&gt;&lt;li&gt;&lt;span&gt;Delayed performance reporting and feedback&lt;/span&gt;&lt;/li&gt;&lt;/ul&gt;" vertex="1">
+          <mxGeometry height="30" width="239" x="-598" y="273" as="geometry" />
+        </mxCell>
+        <mxCell id="9Uv9RlsNkRmdAGTyxFS5-67" edge="1" parent="1" source="9Uv9RlsNkRmdAGTyxFS5-63" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.25;exitDx=0;exitDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="141.33333333333348" y="150" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="9Uv9RlsNkRmdAGTyxFS5-63" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;meta charset=&quot;utf-8&quot;&gt;&lt;ul&gt;&lt;li&gt;Inadequate demand-based resource planning&lt;/li&gt;&lt;/ul&gt;" vertex="1">
+          <mxGeometry height="30" width="220" x="-165" y="143" as="geometry" />
+        </mxCell>
+        <mxCell id="9Uv9RlsNkRmdAGTyxFS5-68" edge="1" parent="1" source="9Uv9RlsNkRmdAGTyxFS5-64" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="89.66666666666697" y="208.33333333333348" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="9Uv9RlsNkRmdAGTyxFS5-64" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;ul&gt;&lt;li&gt;Limited coordination between ED and inpatient units&lt;/li&gt;&lt;/ul&gt;" vertex="1">
+          <mxGeometry height="30" width="202" x="-172" y="194" as="geometry" />
+        </mxCell>
+        <mxCell id="9Uv9RlsNkRmdAGTyxFS5-69" edge="1" parent="1" source="9Uv9RlsNkRmdAGTyxFS5-65" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="44.66666666666697" y="251.66666666666674" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="9Uv9RlsNkRmdAGTyxFS5-65" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;ul&gt;&lt;li&gt;Lack of standardized escalation protocols&lt;/li&gt;&lt;/ul&gt;" vertex="1">
+          <mxGeometry height="30" width="239" x="-235" y="237" as="geometry" />
+        </mxCell>
+        <mxCell id="9Uv9RlsNkRmdAGTyxFS5-70" edge="1" parent="1" source="9Uv9RlsNkRmdAGTyxFS5-66" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.25;exitDx=0;exitDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="14.66666666666697" y="288.3333333333335" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="9Uv9RlsNkRmdAGTyxFS5-66" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;ul&gt;&lt;li&gt;Limited accountability for throughput improvement&lt;/li&gt;&lt;/ul&gt;" vertex="1">
+          <mxGeometry height="30" width="239" x="-279" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="9Uv9RlsNkRmdAGTyxFS5-71" parent="1" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;" value="&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;&lt;strong&gt;Root Cause Analysis – Fishbone (Ishikawa) Diagram&lt;/strong&gt;&lt;br&gt;&lt;em&gt;Emergency Department Throughput &amp;amp; Patient Flow Optimization&lt;/em&gt;&lt;br&gt;&lt;em&gt;UMass Memorial Medical Center – University Campus&lt;/em&gt;&lt;/h1&gt;" vertex="1">
+          <mxGeometry height="130" width="755" x="-640.5" y="-351" as="geometry" />
+        </mxCell>
+        <mxCell id="9Uv9RlsNkRmdAGTyxFS5-72" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;ul&gt;&lt;li&gt;&lt;span&gt;Cause categories: 6&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;span&gt;Potential contributing causes: 24&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;span&gt;Median ED visit duration: 314 minutes&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;span&gt;LWBS rate: 8%&lt;/span&gt;&lt;/li&gt;&lt;/ul&gt;" vertex="1">
+          <mxGeometry height="173" width="288" x="170" y="-298" as="geometry" />
+        </mxCell>
+        <mxCell id="9Uv9RlsNkRmdAGTyxFS5-73" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;SUMMARY ANNOTATIONS&amp;nbsp;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="231" y="-277" as="geometry" />
+        </mxCell>
+        <mxCell id="9Uv9RlsNkRmdAGTyxFS5-74" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;meta charset=&quot;utf-8&quot;&gt;&lt;em&gt;Potential causes are hypothesis-based and derived from representative ED workflows. Internal operational data, stakeholder interviews and direct workflow observations are required to validate actual root causes. Baseline performance measures are derived from publicly reported CMS data.&lt;/em&gt;" vertex="1">
+          <mxGeometry height="65" width="798" x="-484" y="468" as="geometry" />
+        </mxCell>
+        <mxCell id="9Uv9RlsNkRmdAGTyxFS5-75" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;DISCLAIMER&lt;/b&gt;&amp;nbsp;" vertex="1">
+          <mxGeometry height="30" width="60" x="-468" y="450" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

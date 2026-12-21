@@ -1,0 +1,66 @@
+﻿facility_id,hospital_name,hospital_type,existing_kpi_records,selected_kpi_count,reported_kpis,unavailable_kpis,favourable_kpis,unfavourable_kpis,at_benchmark_kpis,absent_kpi_records,reporting_coverage_pct,portfolio_coverage_pct,reporting_coverage_status
+220001,UMASS MEMORIAL HEALTHALLIANCE HOSPITALS,Acute Care Hospitals,11,11,11,0,4,7,0,0,100,100,Complete Coverage
+220002,MOUNT AUBURN HOSPITAL,Acute Care Hospitals,11,11,11,0,3,7,1,0,100,100,Complete Coverage
+220008,STURDY MEMORIAL HOSPITAL,Acute Care Hospitals,11,11,11,0,4,7,0,0,100,100,Complete Coverage
+220010,MERRIMACK HEALTH LAWRENCE HOSPITAL,Acute Care Hospitals,11,11,11,0,3,8,0,0,100,100,Complete Coverage
+220011,CAMBRIDGE HEALTH ALLIANCE,Acute Care Hospitals,11,11,11,0,4,6,1,0,100,100,Complete Coverage
+220012,CAPE COD HOSPITAL,Acute Care Hospitals,11,11,11,0,6,4,1,0,100,100,Complete Coverage
+220015,"COOLEY DICKINSON HOSPITAL INC,THE",Acute Care Hospitals,11,11,11,0,3,8,0,0,100,100,Complete Coverage
+220016,BAYSTATE FRANKLIN MEDICAL CENTER,Acute Care Hospitals,11,11,8,3,3,4,1,0,72.73,72.73,Moderate Coverage
+220017,CARNEY HOSPITAL,Acute Care Hospitals,11,11,0,11,0,0,0,0,0,0,No Reporting
+220019,UMASS MEMORIAL HEALTH - HARRINGTON HOSPITAL,Acute Care Hospitals,11,11,10,1,4,6,0,0,90.91,90.91,High Coverage
+22001F,BEDFORD VA MEDICAL CENTER,Acute Care - Veterans Administration,8,11,0,8,0,0,0,3,0,0,No Reporting
+220020,SAINT ANNE'S HOSPITAL,Acute Care Hospitals,11,11,11,0,6,5,0,0,100,100,Complete Coverage
+220024,HOLYOKE MEDICAL CENTER,Acute Care Hospitals,11,11,10,1,5,4,1,0,90.91,90.91,High Coverage
+220029,ANNA JAQUES HOSPITAL,Acute Care Hospitals,11,11,9,2,2,7,0,0,81.82,81.82,High Coverage
+220030,BAYSTATE WING HOSPITAL,Acute Care Hospitals,11,11,8,3,3,5,0,0,72.73,72.73,Moderate Coverage
+220031,BOSTON MEDICAL CENTER,Acute Care Hospitals,11,11,11,0,4,7,0,0,100,100,Complete Coverage
+220033,NORTHEAST HOSPITAL CORPORATION,Acute Care Hospitals,11,11,11,0,4,6,1,0,100,100,Complete Coverage
+220035,NORTH SHORE MEDICAL CENTER -,Acute Care Hospitals,11,11,11,0,5,6,0,0,100,100,Complete Coverage
+220036,BOSTON MEDICAL CENTER-BRIGHTON,Acute Care Hospitals,11,11,11,0,7,4,0,0,100,100,Complete Coverage
+220046,BERKSHIRE MEDICAL CENTER,Acute Care Hospitals,11,11,11,0,7,4,0,0,100,100,Complete Coverage
+220049,MARLBOROUGH HOSPITAL,Acute Care Hospitals,11,11,10,1,4,6,0,0,90.91,90.91,High Coverage
+220052,SIGNATURE HEALTHCARE BROCKTON HOSPITAL,Acute Care Hospitals,11,11,11,0,4,6,1,0,100,100,Complete Coverage
+220060,BETH ISRAEL DEACONESS HOSPITAL PLYMOUTH,Acute Care Hospitals,11,11,11,0,2,8,1,0,100,100,Complete Coverage
+220062,ADCARE HOSPITAL OF WORCESTER INC,Acute Care Hospitals,11,11,4,7,3,1,0,0,36.36,36.36,Low Coverage
+220063,LOWELL GENERAL HOSPITAL,Acute Care Hospitals,11,11,11,0,3,8,0,0,100,100,Complete Coverage
+220065,BAYSTATE NOBLE HOSPITAL,Acute Care Hospitals,11,11,8,3,1,6,1,0,72.73,72.73,Moderate Coverage
+220066,MERCY MEDICAL CTR,Acute Care Hospitals,11,11,11,0,5,6,0,0,100,100,Complete Coverage
+220070,MELROSEWAKEFIELD HEALTHCARE,Acute Care Hospitals,11,11,11,0,5,6,0,0,100,100,Complete Coverage
+220071,MASSACHUSETTS GENERAL HOSPITAL,Acute Care Hospitals,11,11,11,0,6,5,0,0,100,100,Complete Coverage
+220073,BROWN UNIVERSITY HEALTH MORTON HOSPITAL,Acute Care Hospitals,11,11,11,0,5,6,0,0,100,100,Complete Coverage
+220074,SOUTHCOAST HOSPITALS GROUP,Acute Care Hospitals,11,11,11,0,6,5,0,0,100,100,Complete Coverage
+220075,MASSACHUSETTS EYE AND EAR INFIRMARY -,Acute Care Hospitals,11,11,6,5,3,3,0,0,54.55,54.55,Moderate Coverage
+220077,BAYSTATE MEDICAL CENTER,Acute Care Hospitals,11,11,11,0,4,7,0,0,100,100,Complete Coverage
+220080,HOLY FAMILY HOSPITAL,Acute Care Hospitals,11,11,10,1,2,8,0,0,90.91,90.91,High Coverage
+220083,BETH ISRAEL DEACONESS HOSPITAL - NEEDHAM,Acute Care Hospitals,11,11,10,1,4,6,0,0,90.91,90.91,High Coverage
+220084,EMERSON HOSPITAL -,Acute Care Hospitals,11,11,11,0,6,4,1,0,100,100,Complete Coverage
+220086,BETH ISRAEL DEACONESS MEDICAL CENTER,Acute Care Hospitals,11,11,11,0,4,6,1,0,100,100,Complete Coverage
+220088,NEW ENGLAND BAPTIST HOSPITAL,Acute Care Hospitals,11,11,4,7,4,0,0,0,36.36,36.36,Low Coverage
+220090,MILFORD REGIONAL MEDICAL CENTER,Acute Care Hospitals,11,11,11,0,7,4,0,0,100,100,Complete Coverage
+220095,HEYWOOD HOSPITAL -,Acute Care Hospitals,11,11,9,2,3,6,0,0,81.82,81.82,High Coverage
+220098,NASHOBA VALLEY MEDICAL CENTER,Acute Care Hospitals,11,11,0,11,0,0,0,0,0,0,No Reporting
+22009F,NORTHAMPTON VA MEDICAL CENTER,Acute Care - Veterans Administration,8,11,0,8,0,0,0,3,0,0,No Reporting
+220100,SOUTH SHORE HOSPITAL,Acute Care Hospitals,11,11,11,0,5,5,1,0,100,100,Complete Coverage
+220101,NEWTON-WELLESLEY HOSPITAL,Acute Care Hospitals,11,11,11,0,5,6,0,0,100,100,Complete Coverage
+220105,WINCHESTER HOSPITAL,Acute Care Hospitals,11,11,11,0,3,8,0,0,100,100,Complete Coverage
+220108,BETH ISRAEL DEACONESS HOSPITAL - MILTON,Acute Care Hospitals,11,11,11,0,4,7,0,0,100,100,Complete Coverage
+22010F,VA BOSTON HEALTHCARE SYSTEM - JAMAICA PLAIN,Acute Care - Veterans Administration,8,11,5,3,3,2,0,3,62.5,45.45,Moderate Coverage
+220110,BRIGHAM AND WOMEN'S HOSPITAL,Acute Care Hospitals,11,11,11,0,6,5,0,0,100,100,Complete Coverage
+220111,GOOD SAMARITAN MEDICAL CENTER,Acute Care Hospitals,11,11,11,0,4,7,0,0,100,100,Complete Coverage
+220116,TUFTS MEDICAL CENTER,Acute Care Hospitals,11,11,11,0,5,6,0,0,100,100,Complete Coverage
+220119,BRIGHAM AND WOMEN FAULKNER HOSPITAL,Acute Care Hospitals,11,11,11,0,5,5,1,0,100,100,Complete Coverage
+220126,NORWOOD HOSPITAL,Acute Care Hospitals,11,11,0,11,0,0,0,0,0,0,No Reporting
+220135,FALMOUTH HOSPITAL,Acute Care Hospitals,11,11,11,0,7,3,1,0,100,100,Complete Coverage
+220163,UMASS MEMORIAL MEDICAL CENTER/UNIVERSITY CAMPUS,Acute Care Hospitals,11,11,11,0,6,5,0,0,100,100,Complete Coverage
+220171,"LAHEY HOSPITAL & MEDICAL CENTER, BURLINGTON",Acute Care Hospitals,11,11,11,0,6,5,0,0,100,100,Complete Coverage
+220175,METROWEST MEDICAL CENTER,Acute Care Hospitals,11,11,9,2,1,8,0,0,81.82,81.82,High Coverage
+220176,ST VINCENT HOSPITAL,Acute Care Hospitals,11,11,11,0,3,8,0,0,100,100,Complete Coverage
+220177,NANTUCKET COTTAGE HOSPITAL,Acute Care Hospitals,11,11,6,5,4,2,0,0,54.55,54.55,Moderate Coverage
+221300,MARTHA'S VINEYARD HOSPITAL INC,Critical Access Hospitals,11,11,6,5,4,2,0,0,54.55,54.55,Moderate Coverage
+221302,FAIRVIEW HOSPITAL,Critical Access Hospitals,11,11,5,6,4,1,0,0,45.45,45.45,Low Coverage
+221303,ATHOL MEMORIAL HOSPITAL,Critical Access Hospitals,11,11,6,5,1,2,3,0,54.55,54.55,Moderate Coverage
+221304,NORTH ADAMS REGIONAL HOSPITAL CORPORATION,Critical Access Hospitals,11,11,4,7,4,0,0,0,36.36,36.36,Low Coverage
+223300,FRANCISCAN CHILDREN'S HOSPITAL & REHAB CENTER,Childrens,11,11,0,11,0,0,0,0,0,0,No Reporting
+223302,BOSTON CHILDREN'S HOSPITAL,Childrens,11,11,0,11,0,0,0,0,0,0,No Reporting
+223304,THE SHRINERS' HOSPITAL FOR CHILDREN - BOSTON,Childrens,11,11,0,11,0,0,0,0,0,0,No Reporting
