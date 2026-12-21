@@ -62,3 +62,30 @@ An end-to-end healthcare analytics and business intelligence project using publi
 [Explore Project 2](Project%202%20-%20Hospital%20Quality%20%26%20Operations/)
 
 [View Live Interactive Tableau Dashboard](https://public.tableau.com/app/profile/sravyasree.ugni/viz/MassachusettsHospitalQualityOperationsIntelligenceDashboard/ExecutiveOverview) 
+
+## Project 3 – Emergency Department Throughput & Patient Flow Optimization
+
+**Healthcare Quality Improvement | Patient Safety | Clinical Operations**
+
+Developed an independent healthcare quality improvement case study using CMS Care Compare data, SQL-based benchmarking and structured performance improvement methodologies.
+
+### Key Highlights
+
+- Analyzed 1,387 records across four datasets and screened 23 eligible Massachusetts hospitals.
+- Evaluated ED length of stay and Left Without Being Seen (LWBS) performance against state and national benchmarks.
+- Applied Fishbone, Five Whys, Pareto analysis, FMEA, Lean and PDSA methodologies.
+- Developed current-state and future-state process maps, 11 performance KPIs and a sustainability control plan.
+- Evaluated 12 weeks of simulated performance, demonstrating potential ED length-of-stay and LWBS improvements of 25.16% and 53.88%, respectively, relative to CMS reference values.
+- Published an interactive Tableau dashboard integrating outcome, process, clinical compliance and balancing measures.
+
+**Tools:** SQL, SQLite, Excel, Tableau Public, Draw.io
+
+**Project Links:**
+
+- [Complete Project Repository](Project%203-%20Quality%20Improvement%20/)
+- [Interactive Tableau Dashboard](https://public.tableau.com/app/profile/sravyasree.ugni/viz/EDThroughputPatientFlowOptimizationHealthcareQualityImprovement/EDQualityImprovementDashboard_)
+- [Final Project Report (PDF)](Project%203-%20Quality%20Improvement%20/07_Documentation/ED_Quality_Improvement_Final_Report.pdf)
+
+*Note: CMS baseline measures are actual historical data. Operational findings, proposed interventions and improvement outcomes are hypothetical or simulated.*
+
+---
